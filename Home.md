@@ -1,4 +1,4 @@
-# Welcome to the Lab-7 wiki!
+# Welcome to the Lab-8 wiki!
 # Lab assignment:
 * 1. Implement a web server proxy (related to your own project) to integrate data from at least
 * two Rest services.
