@@ -12,3 +12,6 @@ A small dynamic web project with two simple services. One of them is lowercase t
 
 # Screen shot:
 https://github.com/wangchen2317199/Lab-8/tree/master/Screenshots 
+![Input](https://github.com/wangchen2317199/Lab-8/blob/master/Screenshots/Input.png)
+![Result](https://github.com/wangchen2317199/Lab-8/blob/master/Screenshots/Result.png)
+![TestResult](https://github.com/wangchen2317199/Lab-8/blob/master/Screenshots/TestResult.png)
