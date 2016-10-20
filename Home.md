@@ -8,6 +8,7 @@
 None.
 
 # Brief description about your implement:
+A small dynamic web project with two simple services. One of them is lowercase transform to uppercase and the other one is add calculator services.
 
 # Screen shot:
 https://github.com/wangchen2317199/Lab-8/tree/master/Screenshots 
